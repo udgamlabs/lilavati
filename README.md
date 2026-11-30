@@ -1,10 +1,11 @@
 ![Lilavati · Udgam Labs](./assets/banner.png)
 
-**UDGAM LABS** · Maths model · 95M parameters
-
 # Lilavati
 
 A 95M-parameter English model that solves **maths word problems by writing a short Python program and running it**.
+
+[Model page](https://udgamlabs.com/models/lilavati) · [Hugging Face](https://huggingface.co/udgamlabs/Lilavati) · [Try it](https://udgamlabs.com/models/lilavati#try) · [Lilavati-Checker](https://huggingface.co/udgamlabs/Lilavati-Checker) · [Technical report](https://udgamlabs.com/research/lilavati)
+
 Trained from scratch by **Udgam Labs**. It runs on a laptop CPU. A second 95M model,
 **Lilavati-Checker**, rates its programs, so that many tries can vote.
 
@@ -156,4 +157,10 @@ Code and weights: Apache-2.0.
 
 ---
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+## About Udgam Labs
+
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
